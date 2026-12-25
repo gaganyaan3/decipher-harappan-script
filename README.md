@@ -5,8 +5,8 @@ Deciphering Harappan/Indus script
 
 While I was just walking around Pawana Lake, I noticed this bird footprint near a muddy area and immediately thought of how it was very similar to a few of the symbols from the Harappan script.
 
-<img src="images/bird-leg-print1.jpg" alt="Bird footprint 1" width="300">
-<img src="images/bird-leg-print2.jpg" alt="Bird footprint 2" width="300">
+<img src="images/bird-leg-print1.jpg" alt="Bird footprint 1" width="500">
+<img src="images/bird-leg-print2.jpg" alt="Bird footprint 2" width="500">
 
 - Sign 069, Sign 071, Sign 090, M161 / M162 - Bird footprint
 - Sign 762 - Maybe Fish carrying bird
